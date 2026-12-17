@@ -1,6 +1,6 @@
 {
-  "date": "2026-07-06",
-  "status": "historical_estimates",
+  "date": "2026-12-17",
+  "status": "reference_estimates",
   "routes": [
     {
       "id": "sea-1",
@@ -887,7 +887,7 @@
       "chinaChargesIncluded": true
     }
   ],
-  "validUntil": "2026-10-06",
+  "validUntil": "2027-06-17",
   "currency": "USD",
   "markup": 0.2
 }
