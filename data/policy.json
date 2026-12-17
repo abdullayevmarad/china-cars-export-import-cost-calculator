@@ -8,8 +8,6 @@
   "loadingCNY": 3000,
   "portUSD": 545,
   "protectionUSD": 200,
-  "fxBuffer": 0.005,
-  "freightMarkup": 0.2,
   "insurance": [
     [
       200000,
