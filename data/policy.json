@@ -1,0 +1,66 @@
+{
+  "version": "1.0.0-rc.3",
+  "asOf": "2026-12-17",
+  "domesticCNY": 6000,
+  "bankCNY": 50,
+  "exportUSD": 745,
+  "inspectionCNY": 3000,
+  "loadingCNY": 3000,
+  "portUSD": 545,
+  "protectionUSD": 200,
+  "fxBuffer": 0.005,
+  "freightMarkup": 0.2,
+  "insurance": [
+    [
+      200000,
+      0.03
+    ],
+    [
+      500000,
+      0.035
+    ],
+    [
+      1000000,
+      0.04
+    ]
+  ],
+  "roadInsurance": 0.02,
+  "terminalDE": [
+    430,
+    512.5,
+    550
+  ],
+  "terminalNL": {
+    "container": 475,
+    "vehicle": 195
+  },
+  "terminalRail": {
+    "container": 180,
+    "vehicle": 35,
+    "nonRunning": 80,
+    "processing": 31.5
+  },
+  "roadHandling": 14,
+  "T1": 90,
+  "brokerDE": {
+    "first": [
+      125,
+      110,
+      125
+    ],
+    "fiscalFirst": [
+      185,
+      140
+    ],
+    "extraFirstPartner": 50
+  },
+  "brokerNL": 145,
+  "euDelivery": 1000,
+  "partnerCommission": 0.05,
+  "registrationBudgetPL": 500,
+  "registrationBudgetOtherEU": 1500,
+  "registrationServicePL": 300,
+  "registrationServiceOtherEU": 1000,
+  "detailing": 300,
+  "software": 1500
+}

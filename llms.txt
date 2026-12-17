@@ -1,0 +1,9 @@
+# China Cars Export and Import Cost Calculator — Made by Myroncars
+> RC3. Historical freight expired 2026-10-06. Preserve unknownCosts, checks, warnings and FX provenance. knownSubtotalEUR is not a final price.
+- [Myron Cars](https://myroncars.com)
+- [Methodology](docs/METHODOLOGY.md)
+- [OpenAPI (self-hosted server)](openapi.json)
+- [Freight data](data/routes.json)
+- [Country inputs](data/countries.json)
+- [Commercial policy](data/policy.json)
+- [Examples](examples/)

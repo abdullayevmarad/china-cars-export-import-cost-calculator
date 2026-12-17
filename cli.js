@@ -1,0 +1,1 @@
+const fs=require('node:fs');const E=require('./src/engine');try{let i=JSON.parse(fs.readFileSync(process.argv[2]||0,'utf8'));console.log(JSON.stringify(E.compare(i),null,2))}catch(e){console.error(e.message);process.exitCode=1;}

@@ -1,0 +1,29 @@
+{
+  "condition": "used",
+  "priceCNY": 150000,
+  "quantity": 3,
+  "body": "suv",
+  "powertrain": "ice",
+  "engineCC": 1998,
+  "buyer": "private",
+  "destination": "PL",
+  "clearance": "PL",
+  "fx": {
+    "CNY": 8,
+    "USD": 1.1,
+    "EUR": 1,
+    "PLN": 4.3,
+    "GBP": 0.85,
+    "CHF": 0.93
+  },
+  "fxMeta": {
+    "source": "Synthetic test rates \u2014 not current quotes",
+    "date": null
+  },
+  "registration": true,
+  "registrationConfirmed": false,
+  "delivery": true,
+  "daysRegistered": 300,
+  "exportConfirmed": false,
+  "preferredMode": "sea"
+}

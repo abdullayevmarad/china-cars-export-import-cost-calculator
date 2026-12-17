@@ -1,0 +1,439 @@
+{
+  "openapi": "3.1.0",
+  "info": {
+    "title": "China Cars Export and Import Cost Calculator — Made by Myroncars",
+    "version": "1.0.0-rc.3",
+    "description": "Indicative only; knownSubtotalEUR is not a final landed price. Rate date and missing costs are returned. This release provides a self-hosted REST implementation, not a hosted API. Freight rates are historical; unknown costs must remain explicit."
+  },
+  "paths": {
+    "/api/v1/routes": {
+      "get": {
+        "summary": "List historical freight routes",
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/api/v1/countries": {
+      "get": {
+        "summary": "List supported country codes",
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/health": {
+      "get": {
+        "summary": "Health",
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/api/v1/compare": {
+      "post": {
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/Input"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Estimate with missing fields and warnings"
+          },
+          "400": {
+            "description": "Invalid input"
+          },
+          "429": {
+            "description": "Rate limited"
+          }
+        }
+      }
+    },
+    "/api/v1/estimate": {
+      "post": {
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "required": [
+                  "input",
+                  "routeId"
+                ],
+                "properties": {
+                  "input": {
+                    "$ref": "#/components/schemas/Input"
+                  },
+                  "routeId": {
+                    "type": "string"
+                  },
+                  "containerType": {
+                    "type": "string"
+                  },
+                  "shared": {
+                    "type": "boolean"
+                  }
+                }
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Estimate with missing fields and warnings"
+          },
+          "400": {
+            "description": "Invalid input"
+          },
+          "429": {
+            "description": "Rate limited"
+          }
+        }
+      }
+    }
+  },
+  "components": {
+    "schemas": {
+      "Input": {
+        "type": "object",
+        "required": [
+          "priceCNY",
+          "quantity",
+          "condition",
+          "body",
+          "powertrain",
+          "buyer",
+          "destination",
+          "fx"
+        ],
+        "properties": {
+          "condition": {
+            "type": "string",
+            "enum": [
+              "used",
+              "new"
+            ]
+          },
+          "body": {
+            "type": "string",
+            "enum": [
+              "mini",
+              "sedan",
+              "suv",
+              "oversize"
+            ]
+          },
+          "powertrain": {
+            "type": "string",
+            "enum": [
+              "ice",
+              "hev",
+              "phev",
+              "bev",
+              "erev"
+            ]
+          },
+          "buyer": {
+            "type": "string",
+            "enum": [
+              "private",
+              "business"
+            ]
+          },
+          "preferredMode": {
+            "type": "string",
+            "enum": [
+              "sea",
+              "rail",
+              "road"
+            ]
+          },
+          "containerType": {
+            "type": "string",
+            "enum": [
+              "",
+              "20GP",
+              "40GP",
+              "40HQ"
+            ]
+          },
+          "vatMode": {
+            "type": "string",
+            "enum": [
+              "standard",
+              "procedure42"
+            ]
+          },
+          "bevCustomsStatus": {
+            "type": "string",
+            "enum": [
+              "unknown",
+              "genuinely_used"
+            ]
+          },
+          "priceCNY": {
+            "type": "number",
+            "exclusiveMinimum": 0
+          },
+          "quantity": {
+            "type": "integer",
+            "minimum": 1,
+            "maximum": 100
+          },
+          "destination": {
+            "type": "string",
+            "enum": [
+              "AT",
+              "BE",
+              "BG",
+              "HR",
+              "CY",
+              "CZ",
+              "DK",
+              "EE",
+              "FI",
+              "FR",
+              "DE",
+              "GR",
+              "HU",
+              "IE",
+              "IT",
+              "LV",
+              "LT",
+              "LU",
+              "MT",
+              "NL",
+              "PL",
+              "PT",
+              "RO",
+              "SK",
+              "SI",
+              "ES",
+              "SE",
+              "GB",
+              "CH",
+              "NO",
+              "RS",
+              "AL",
+              "MK",
+              "UA",
+              "LI",
+              "AM",
+              "GE",
+              "TR",
+              "MD",
+              "BA",
+              "ME",
+              "IS"
+            ]
+          },
+          "clearance": {
+            "type": "string",
+            "enum": [
+              "",
+              "AT",
+              "BE",
+              "BG",
+              "HR",
+              "CY",
+              "CZ",
+              "DK",
+              "EE",
+              "FI",
+              "FR",
+              "DE",
+              "GR",
+              "HU",
+              "IE",
+              "IT",
+              "LV",
+              "LT",
+              "LU",
+              "MT",
+              "NL",
+              "PL",
+              "PT",
+              "RO",
+              "SK",
+              "SI",
+              "ES",
+              "SE",
+              "GB",
+              "CH",
+              "NO",
+              "RS",
+              "AL",
+              "MK",
+              "UA",
+              "LI",
+              "AM",
+              "GE",
+              "TR",
+              "MD",
+              "BA",
+              "ME",
+              "IS"
+            ]
+          },
+          "fx": {
+            "type": "object",
+            "required": [
+              "CNY",
+              "USD"
+            ],
+            "additionalProperties": {
+              "type": "number",
+              "exclusiveMinimum": 0
+            },
+            "description": "Currency units per EUR; use current official reference or manually verified rate."
+          },
+          "fxMeta": {
+            "type": "object"
+          },
+          "engineCC": {
+            "type": "number",
+            "minimum": 0
+          },
+          "daysRegistered": {
+            "type": "number",
+            "minimum": 0
+          },
+          "additionalDutyRate": {
+            "type": "number",
+            "minimum": 0
+          },
+          "inspectionHours": {
+            "type": "number",
+            "minimum": 0
+          },
+          "storageDays": {
+            "type": "number",
+            "minimum": 0
+          },
+          "customsValueEUR": {
+            "type": "number",
+            "minimum": 0
+          },
+          "vatBaseEUR": {
+            "type": "number",
+            "minimum": 0
+          },
+          "exciseBaseEUR": {
+            "type": "number",
+            "minimum": 0
+          },
+          "exciseEUR": {
+            "type": "number",
+            "minimum": 0
+          },
+          "localTaxEUR": {
+            "type": "number",
+            "minimum": 0
+          },
+          "terminalEUR": {
+            "type": "number",
+            "minimum": 0
+          },
+          "brokerEUR": {
+            "type": "number",
+            "minimum": 0
+          },
+          "deliveryEUR": {
+            "type": "number",
+            "minimum": 0
+          },
+          "registrationEUR": {
+            "type": "number",
+            "minimum": 0
+          },
+          "approvalEUR": {
+            "type": "number",
+            "minimum": 0
+          },
+          "translationEUR": {
+            "type": "number",
+            "minimum": 0
+          },
+          "adapterEUR": {
+            "type": "number",
+            "minimum": 0
+          },
+          "deepInspection": {
+            "type": "boolean"
+          },
+          "protection": {
+            "type": "boolean"
+          },
+          "software": {
+            "type": "boolean"
+          },
+          "partner": {
+            "type": "boolean"
+          },
+          "manufacturerLetter": {
+            "type": "boolean"
+          },
+          "exportConfirmed": {
+            "type": "boolean"
+          },
+          "bevStatusConfirmed": {
+            "type": "boolean"
+          },
+          "fiscalConfirmed": {
+            "type": "boolean"
+          },
+          "registrationConfirmed": {
+            "type": "boolean"
+          },
+          "registration": {
+            "type": "boolean"
+          },
+          "delivery": {
+            "type": "boolean"
+          },
+          "detailing": {
+            "type": "boolean"
+          },
+          "adapterNeeded": {
+            "type": "boolean"
+          },
+          "transit": {
+            "type": "boolean"
+          },
+          "nonRunning": {
+            "type": "boolean"
+          },
+          "customsInspection": {
+            "type": "boolean"
+          },
+          "storageProfileDE": {
+            "type": "string",
+            "enum": [
+              "partner1",
+              "partner2"
+            ]
+          }
+        }
+      }
+    }
+  },
+  "servers": [
+    {
+      "url": "http://localhost:8080",
+      "description": "Local self-hosted reference server. Replace with deployed HTTPS URL; GitHub Pages does not run API."
+    }
+  ]
+}

@@ -1,0 +1,893 @@
+{
+  "date": "2026-07-06",
+  "status": "historical_estimates",
+  "routes": [
+    {
+      "id": "sea-1",
+      "mode": "sea",
+      "origin": "Shanghai",
+      "country": "DE",
+      "destination": "Hamburg",
+      "days": "30–38",
+      "rates": {
+        "20GP": 3590,
+        "40GP": 5940,
+        "40HQ": 6200
+      },
+      "unit": "container",
+      "source": "china_container_shipping_rates_90_routes(6).xlsx / Прайс / 2",
+      "comment": "Северная Европа; базовый порт Hamburg, не включает destination charges.",
+      "chinaChargesIncluded": true
+    },
+    {
+      "id": "sea-2",
+      "mode": "sea",
+      "origin": "Shanghai",
+      "country": "NL",
+      "destination": "Rotterdam",
+      "days": "30–36",
+      "rates": {
+        "20GP": 3250,
+        "40GP": 5380,
+        "40HQ": 5640
+      },
+      "unit": "container",
+      "source": "china_container_shipping_rates_90_routes(6).xlsx / Прайс / 3",
+      "comment": "Северная Европа; benchmark Shanghai–Rotterdam.",
+      "chinaChargesIncluded": true
+    },
+    {
+      "id": "sea-3",
+      "mode": "sea",
+      "origin": "Ningbo",
+      "country": "BE",
+      "destination": "Antwerp",
+      "days": "31–39",
+      "rates": {
+        "20GP": 3460,
+        "40GP": 5720,
+        "40HQ": 5980
+      },
+      "unit": "container",
+      "source": "china_container_shipping_rates_90_routes(6).xlsx / Прайс / 4",
+      "comment": "Северная Европа; через Antwerp/Zeebrugge по линии.",
+      "chinaChargesIncluded": true
+    },
+    {
+      "id": "sea-4",
+      "mode": "sea",
+      "origin": "Shanghai",
+      "country": "GB",
+      "destination": "Felixstowe",
+      "days": "30–40",
+      "rates": {
+        "20GP": 3520,
+        "40GP": 5830,
+        "40HQ": 6090
+      },
+      "unit": "container",
+      "source": "china_container_shipping_rates_90_routes(6).xlsx / Прайс / 5",
+      "comment": "UK; возможны локальные сборы UK port/ISPS отдельно.",
+      "chinaChargesIncluded": true
+    },
+    {
+      "id": "sea-5",
+      "mode": "sea",
+      "origin": "Ningbo",
+      "country": "FR",
+      "destination": "Le Havre",
+      "days": "31–40",
+      "rates": {
+        "20GP": 3520,
+        "40GP": 5830,
+        "40HQ": 6090
+      },
+      "unit": "container",
+      "source": "china_container_shipping_rates_90_routes(6).xlsx / Прайс / 6",
+      "comment": "Северная Европа; возможен feeder до inland point.",
+      "chinaChargesIncluded": true
+    },
+    {
+      "id": "sea-6",
+      "mode": "sea",
+      "origin": "Shenzhen/Yantian",
+      "country": "ES",
+      "destination": "Valencia",
+      "days": "28–38",
+      "rates": {
+        "20GP": 4100,
+        "40GP": 6800,
+        "40HQ": 7060
+      },
+      "unit": "container",
+      "source": "china_container_shipping_rates_90_routes(6).xlsx / Прайс / 7",
+      "comment": "Средиземноморье; ставка ближе к Med market.",
+      "chinaChargesIncluded": true
+    },
+    {
+      "id": "sea-7",
+      "mode": "sea",
+      "origin": "Shanghai",
+      "country": "IT",
+      "destination": "Genoa",
+      "days": "29–39",
+      "rates": {
+        "20GP": 4330,
+        "40GP": 7190,
+        "40HQ": 7440
+      },
+      "unit": "container",
+      "source": "china_container_shipping_rates_90_routes(6).xlsx / Прайс / 8",
+      "comment": "Средиземноморье; benchmark Shanghai–Genoa.",
+      "chinaChargesIncluded": true
+    },
+    {
+      "id": "sea-8",
+      "mode": "sea",
+      "origin": "Ningbo",
+      "country": "PL",
+      "destination": "Gdansk",
+      "days": "34–44",
+      "rates": {
+        "20GP": 3650,
+        "40GP": 6050,
+        "40HQ": 6300
+      },
+      "unit": "container",
+      "source": "china_container_shipping_rates_90_routes(6).xlsx / Прайс / 9",
+      "comment": "Baltic feeder/прямой сервис зависит от линии.",
+      "chinaChargesIncluded": true
+    },
+    {
+      "id": "sea-9",
+      "mode": "sea",
+      "origin": "Shenzhen",
+      "country": "GR",
+      "destination": "Piraeus",
+      "days": "25–35",
+      "rates": {
+        "20GP": 4000,
+        "40GP": 6640,
+        "40HQ": 6900
+      },
+      "unit": "container",
+      "source": "china_container_shipping_rates_90_routes(6).xlsx / Прайс / 10",
+      "comment": "Med hub; возможна перегрузка/feeder.",
+      "chinaChargesIncluded": true
+    },
+    {
+      "id": "sea-11",
+      "mode": "sea",
+      "origin": "Ningbo",
+      "country": "PT",
+      "destination": "Lisbon",
+      "days": "34–45",
+      "rates": {
+        "20GP": 3840,
+        "40GP": 6370,
+        "40HQ": 6630
+      },
+      "unit": "container",
+      "source": "china_container_shipping_rates_90_routes(6).xlsx / Прайс / 12",
+      "comment": "Часто через Испанию/Северную Европу + feeder.",
+      "chinaChargesIncluded": true
+    },
+    {
+      "id": "sea-12",
+      "mode": "sea",
+      "origin": "Qingdao",
+      "country": "DK",
+      "destination": "Aarhus",
+      "days": "35–45",
+      "rates": {
+        "20GP": 3620,
+        "40GP": 5990,
+        "40HQ": 6250
+      },
+      "unit": "container",
+      "source": "china_container_shipping_rates_90_routes(6).xlsx / Прайс / 13",
+      "comment": "Скандинавия; feeder после главного EU порта.",
+      "chinaChargesIncluded": true
+    },
+    {
+      "id": "sea-13",
+      "mode": "sea",
+      "origin": "Shanghai",
+      "country": "SE",
+      "destination": "Gothenburg",
+      "days": "35–45",
+      "rates": {
+        "20GP": 3680,
+        "40GP": 6100,
+        "40HQ": 6360
+      },
+      "unit": "container",
+      "source": "china_container_shipping_rates_90_routes(6).xlsx / Прайс / 14",
+      "comment": "Скандинавия; возможен feeder.",
+      "chinaChargesIncluded": true
+    },
+    {
+      "id": "sea-14",
+      "mode": "sea",
+      "origin": "Ningbo",
+      "country": "NO",
+      "destination": "Oslo",
+      "days": "36–48",
+      "rates": {
+        "20GP": 3780,
+        "40GP": 6260,
+        "40HQ": 6520
+      },
+      "unit": "container",
+      "source": "china_container_shipping_rates_90_routes(6).xlsx / Прайс / 15",
+      "comment": "Норвегия; локальные сборы выше среднего.",
+      "chinaChargesIncluded": true
+    },
+    {
+      "id": "sea-15",
+      "mode": "sea",
+      "origin": "Shanghai",
+      "country": "FI",
+      "destination": "Helsinki",
+      "days": "36–48",
+      "rates": {
+        "20GP": 3710,
+        "40GP": 6150,
+        "40HQ": 6410
+      },
+      "unit": "container",
+      "source": "china_container_shipping_rates_90_routes(6).xlsx / Прайс / 16",
+      "comment": "Балтика; возможен feeder.",
+      "chinaChargesIncluded": true
+    },
+    {
+      "id": "sea-16",
+      "mode": "sea",
+      "origin": "Ningbo",
+      "country": "LT",
+      "destination": "Klaipeda",
+      "days": "36–48",
+      "rates": {
+        "20GP": 3780,
+        "40GP": 6260,
+        "40HQ": 6520
+      },
+      "unit": "container",
+      "source": "china_container_shipping_rates_90_routes(6).xlsx / Прайс / 17",
+      "comment": "Балтика; feeder/транзит через EU hub.",
+      "chinaChargesIncluded": true
+    },
+    {
+      "id": "sea-17",
+      "mode": "sea",
+      "origin": "Shanghai",
+      "country": "LV",
+      "destination": "Riga",
+      "days": "37–49",
+      "rates": {
+        "20GP": 3810,
+        "40GP": 6320,
+        "40HQ": 6570
+      },
+      "unit": "container",
+      "source": "china_container_shipping_rates_90_routes(6).xlsx / Прайс / 18",
+      "comment": "Балтика; feeder/транзит через EU hub.",
+      "chinaChargesIncluded": true
+    },
+    {
+      "id": "sea-18",
+      "mode": "sea",
+      "origin": "Qingdao",
+      "country": "EE",
+      "destination": "Tallinn / Muuga",
+      "days": "38–50",
+      "rates": {
+        "20GP": 3840,
+        "40GP": 6370,
+        "40HQ": 6630
+      },
+      "unit": "container",
+      "source": "china_container_shipping_rates_90_routes(6).xlsx / Прайс / 19",
+      "comment": "Балтика; feeder/транзит через EU hub.",
+      "chinaChargesIncluded": true
+    },
+    {
+      "id": "sea-19",
+      "mode": "sea",
+      "origin": "Ningbo",
+      "country": "SI",
+      "destination": "Koper",
+      "days": "30–42",
+      "rates": {
+        "20GP": 4170,
+        "40GP": 6910,
+        "40HQ": 7160
+      },
+      "unit": "container",
+      "source": "china_container_shipping_rates_90_routes(6).xlsx / Прайс / 20",
+      "comment": "Adriatic/Med; Koper как базовый порт.",
+      "chinaChargesIncluded": true
+    },
+    {
+      "id": "sea-20",
+      "mode": "sea",
+      "origin": "Shenzhen",
+      "country": "HR",
+      "destination": "Rijeka",
+      "days": "31–43",
+      "rates": {
+        "20GP": 4170,
+        "40GP": 6910,
+        "40HQ": 7160
+      },
+      "unit": "container",
+      "source": "china_container_shipping_rates_90_routes(6).xlsx / Прайс / 21",
+      "comment": "Adriatic/Med; Rijeka как базовый порт.",
+      "chinaChargesIncluded": true
+    },
+    {
+      "id": "sea-21",
+      "mode": "sea",
+      "origin": "Shanghai",
+      "country": "RO",
+      "destination": "Constanta",
+      "days": "32–45",
+      "rates": {
+        "20GP": 4230,
+        "40GP": 7010,
+        "40HQ": 7270
+      },
+      "unit": "container",
+      "source": "china_container_shipping_rates_90_routes(6).xlsx / Прайс / 22",
+      "comment": "Черное море; возможна перегрузка.",
+      "chinaChargesIncluded": true
+    },
+    {
+      "id": "sea-22",
+      "mode": "sea",
+      "origin": "Ningbo",
+      "country": "BG",
+      "destination": "Varna",
+      "days": "33–46",
+      "rates": {
+        "20GP": 4230,
+        "40GP": 7010,
+        "40HQ": 7270
+      },
+      "unit": "container",
+      "source": "china_container_shipping_rates_90_routes(6).xlsx / Прайс / 23",
+      "comment": "Черное море; возможна перегрузка.",
+      "chinaChargesIncluded": true
+    },
+    {
+      "id": "sea-24",
+      "mode": "sea",
+      "origin": "Xiamen",
+      "country": "CY",
+      "destination": "Limassol",
+      "days": "32–44",
+      "rates": {
+        "20GP": 4100,
+        "40GP": 6800,
+        "40HQ": 7060
+      },
+      "unit": "container",
+      "source": "china_container_shipping_rates_90_routes(6).xlsx / Прайс / 25",
+      "comment": "Средиземноморье; островной feeder возможен.",
+      "chinaChargesIncluded": true
+    },
+    {
+      "id": "rail-1",
+      "mode": "rail",
+      "origin": "Chengdu / 成都",
+      "country": "PL",
+      "destination": "Lodz / Łódź",
+      "days": "12–14",
+      "corridor": "Китай → Казахстан → Россия → Беларусь → Польша",
+      "rates": {
+        "40HQ": 4950
+      },
+      "unit": "container",
+      "cars": 3,
+      "source": "rail_40hq_delivery_rates_china_europe(4).xlsx / ЖД 40HQ / 5",
+      "comment": "Средняя ставка из диапазона $4,000–$5,000.",
+      "chinaChargesIncluded": true
+    },
+    {
+      "id": "rail-2",
+      "mode": "rail",
+      "origin": "Yiwu / 义乌",
+      "country": "ES",
+      "destination": "Madrid / Мадрид",
+      "days": "18–20",
+      "corridor": "Китай → Казахстан → Россия → Беларусь → Польша → Германия → Франция → Испания",
+      "rates": {
+        "40HQ": 6600
+      },
+      "unit": "container",
+      "cars": 3,
+      "source": "rail_40hq_delivery_rates_china_europe(4).xlsx / ЖД 40HQ / 6",
+      "comment": "Средняя ставка из диапазона $5,500–$6,500.",
+      "chinaChargesIncluded": true
+    },
+    {
+      "id": "rail-3",
+      "mode": "rail",
+      "origin": "Chongqing Tuanjie Village / 重庆团结村",
+      "country": "DE",
+      "destination": "Duisburg / Дуйсбург",
+      "days": "13–17",
+      "corridor": "Китай → Казахстан → Россия → Беларусь → Польша → Германия",
+      "rates": {
+        "40HQ": 5500
+      },
+      "unit": "container",
+      "cars": 3,
+      "source": "rail_40hq_delivery_rates_china_europe(4).xlsx / ЖД 40HQ / 7",
+      "comment": "Средняя ставка из диапазона $4,500–$5,500.",
+      "chinaChargesIncluded": true
+    },
+    {
+      "id": "rail-4",
+      "mode": "rail",
+      "origin": "Zhengzhou / 郑州",
+      "country": "DE",
+      "destination": "Hamburg / Гамбург",
+      "days": "15–16",
+      "corridor": "Китай → Казахстан → Россия → Беларусь → Польша → Германия",
+      "rates": {
+        "40HQ": 5500
+      },
+      "unit": "container",
+      "cars": 3,
+      "source": "rail_40hq_delivery_rates_china_europe(4).xlsx / ЖД 40HQ / 8",
+      "comment": "Средняя ставка из диапазона $4,500–$5,500.",
+      "chinaChargesIncluded": true
+    },
+    {
+      "id": "rail-5",
+      "mode": "rail",
+      "origin": "Wuhan / 武汉",
+      "country": "FR",
+      "destination": "Lyon / Лион",
+      "days": "18–20",
+      "corridor": "Китай → Казахстан → Россия → Беларусь → Польша → Германия → Франция",
+      "rates": {
+        "40HQ": 6325
+      },
+      "unit": "container",
+      "cars": 3,
+      "source": "rail_40hq_delivery_rates_china_europe(4).xlsx / ЖД 40HQ / 9",
+      "comment": "Средняя ставка из диапазона $5,000–$6,500.",
+      "chinaChargesIncluded": true
+    },
+    {
+      "id": "rail-10",
+      "mode": "rail",
+      "origin": "Xi'an / 西安",
+      "country": "PL",
+      "destination": "Małaszewicze / Малашевиче",
+      "days": "12–16",
+      "corridor": "Китай → Казахстан → Россия → Беларусь → Польша",
+      "rates": {
+        "40HQ": 5280
+      },
+      "unit": "container",
+      "cars": 3,
+      "source": "rail_40hq_delivery_rates_china_europe(4).xlsx / ЖД 40HQ / 14",
+      "comment": "Ключевой входной терминал ЕС; ставка рассчитана по рынку China–Europe 40HQ.",
+      "chinaChargesIncluded": true
+    },
+    {
+      "id": "rail-11",
+      "mode": "rail",
+      "origin": "Xi'an / 西安",
+      "country": "PL",
+      "destination": "Warsaw / Варшава",
+      "days": "16–20",
+      "corridor": "Китай → Казахстан → Россия → Беларусь → Польша",
+      "rates": {
+        "40HQ": 5500
+      },
+      "unit": "container",
+      "cars": 3,
+      "source": "rail_40hq_delivery_rates_china_europe(4).xlsx / ЖД 40HQ / 15",
+      "comment": "Основной европейский хаб; ставка рассчитана по рынку China–Europe 40HQ.",
+      "chinaChargesIncluded": true
+    },
+    {
+      "id": "rail-12",
+      "mode": "rail",
+      "origin": "Xi'an / 西安",
+      "country": "DE",
+      "destination": "Duisburg / Дуйсбург",
+      "days": "15–18",
+      "corridor": "Китай → Казахстан → Россия → Беларусь → Польша → Германия",
+      "rates": {
+        "40HQ": 5720
+      },
+      "unit": "container",
+      "cars": 3,
+      "source": "rail_40hq_delivery_rates_china_europe(4).xlsx / ЖД 40HQ / 16",
+      "comment": "Оценка рядом с маршрутом Chongqing → Duisburg, с поправкой на терминал.",
+      "chinaChargesIncluded": true
+    },
+    {
+      "id": "rail-13",
+      "mode": "rail",
+      "origin": "Xi'an / 西安",
+      "country": "CZ",
+      "destination": "Prague / Прага",
+      "days": "11–18",
+      "corridor": "Китай → Казахстан → Россия → Беларусь → Польша → Чехия",
+      "rates": {
+        "40HQ": 5830
+      },
+      "unit": "container",
+      "cars": 3,
+      "source": "rail_40hq_delivery_rates_china_europe(4).xlsx / ЖД 40HQ / 17",
+      "comment": "Есть фиксированный сервис Xi'an → Prague; ставка дана как ориентир 40HQ.",
+      "chinaChargesIncluded": true
+    },
+    {
+      "id": "rail-14",
+      "mode": "rail",
+      "origin": "Zhengzhou / 郑州",
+      "country": "PL",
+      "destination": "Warsaw / Варшава",
+      "days": "12–16",
+      "corridor": "Китай → Казахстан → Россия → Беларусь → Польша",
+      "rates": {
+        "40HQ": 5170
+      },
+      "unit": "container",
+      "cars": 3,
+      "source": "rail_40hq_delivery_rates_china_europe(4).xlsx / ЖД 40HQ / 18",
+      "comment": "Маршрут Zhengzhou → Warsaw указан в CRE; ставка ниже Hamburg за счёт более короткого плеча.",
+      "chinaChargesIncluded": true
+    },
+    {
+      "id": "rail-15",
+      "mode": "rail",
+      "origin": "Chengdu / 成都",
+      "country": "NL",
+      "destination": "Tilburg / Тилбург",
+      "days": "15–20",
+      "corridor": "Китай → Казахстан → Россия → Беларусь → Польша → Германия → Нидерланды",
+      "rates": {
+        "40HQ": 5940
+      },
+      "unit": "container",
+      "cars": 3,
+      "source": "rail_40hq_delivery_rates_china_europe(4).xlsx / ЖД 40HQ / 19",
+      "comment": "Tilburg — один из ключевых европейских пунктов; ставка на базе Europe 40HQ.",
+      "chinaChargesIncluded": true
+    },
+    {
+      "id": "rail-16",
+      "mode": "rail",
+      "origin": "Changsha / 长沙",
+      "country": "DE",
+      "destination": "Duisburg / Дуйсбург",
+      "days": "18",
+      "corridor": "Китай → Казахстан → Россия → Беларусь → Польша → Германия",
+      "rates": {
+        "40HQ": 6050
+      },
+      "unit": "container",
+      "cars": 3,
+      "source": "rail_40hq_delivery_rates_china_europe(4).xlsx / ЖД 40HQ / 20",
+      "comment": "Маршрут есть в CRE; ставка близка к верхней части China–Germany rail.",
+      "chinaChargesIncluded": true
+    },
+    {
+      "id": "rail-17",
+      "mode": "rail",
+      "origin": "Changsha / 长沙",
+      "country": "PL",
+      "destination": "Poznań / Познань",
+      "days": "15–19",
+      "corridor": "Китай → Казахстан → Россия → Беларусь → Польша",
+      "rates": {
+        "40HQ": 5720
+      },
+      "unit": "container",
+      "cars": 3,
+      "source": "rail_40hq_delivery_rates_china_europe(4).xlsx / ЖД 40HQ / 21",
+      "comment": "Новый маршрут через Khorgos; ставка как Польша/Центральная Европа.",
+      "chinaChargesIncluded": true
+    },
+    {
+      "id": "rail-18",
+      "mode": "rail",
+      "origin": "Jinan / 济南",
+      "country": "HU",
+      "destination": "Budapest / Будапешт",
+      "days": "16–21",
+      "corridor": "Китай → Казахстан → Россия → Беларусь → Польша → Венгрия",
+      "rates": {
+        "40HQ": 5940
+      },
+      "unit": "container",
+      "cars": 3,
+      "source": "rail_40hq_delivery_rates_china_europe(4).xlsx / ЖД 40HQ / 22",
+      "comment": "Маршрут Jinan → Budapest указан в расписаниях CRE; ставка как Central Europe.",
+      "chinaChargesIncluded": true
+    },
+    {
+      "id": "rail-19",
+      "mode": "rail",
+      "origin": "Chongqing / 重庆",
+      "country": "HU",
+      "destination": "Budapest / Будапешт",
+      "days": "16–21",
+      "corridor": "Китай → Казахстан → Россия → Беларусь → Польша → Венгрия",
+      "rates": {
+        "40HQ": 5830
+      },
+      "unit": "container",
+      "cars": 3,
+      "source": "rail_40hq_delivery_rates_china_europe(4).xlsx / ЖД 40HQ / 23",
+      "comment": "Маршрут указан в CRE; ставка чуть выше Germany benchmark.",
+      "chinaChargesIncluded": true
+    },
+    {
+      "id": "rail-20",
+      "mode": "rail",
+      "origin": "Xi'an / 西安",
+      "country": "HU",
+      "destination": "Budapest / Будапешт",
+      "days": "16–21",
+      "corridor": "Китай → Казахстан → Россия → Беларусь → Польша → Венгрия",
+      "rates": {
+        "40HQ": 5830
+      },
+      "unit": "container",
+      "cars": 3,
+      "source": "rail_40hq_delivery_rates_china_europe(4).xlsx / ЖД 40HQ / 24",
+      "comment": "Маршрут Xi'an → Budapest указан в CRE; ставка как Central Europe.",
+      "chinaChargesIncluded": true
+    },
+    {
+      "id": "rail-21",
+      "mode": "rail",
+      "origin": "Suzhou / 苏州",
+      "country": "PL",
+      "destination": "Warsaw / Варшава",
+      "days": "15",
+      "corridor": "Китай → Россия/Беларусь → Польша",
+      "rates": {
+        "40HQ": 5500
+      },
+      "unit": "container",
+      "cars": 3,
+      "source": "rail_40hq_delivery_rates_china_europe(4).xlsx / ЖД 40HQ / 25",
+      "comment": "Маршрут Suzhou → Warsaw указан в CRE; ставка как Польша/ЕС.",
+      "chinaChargesIncluded": true
+    },
+    {
+      "id": "rail-22",
+      "mode": "rail",
+      "origin": "Suzhou / 苏州",
+      "country": "DE",
+      "destination": "Hamburg / Гамбург",
+      "days": "15–18",
+      "corridor": "Китай → Россия/Беларусь → Польша → Германия",
+      "rates": {
+        "40HQ": 5720
+      },
+      "unit": "container",
+      "cars": 3,
+      "source": "rail_40hq_delivery_rates_china_europe(4).xlsx / ЖД 40HQ / 26",
+      "comment": "Маршрут Suzhou → Hamburg/Duisburg указан в CRE.",
+      "chinaChargesIncluded": true
+    },
+    {
+      "id": "rail-23",
+      "mode": "rail",
+      "origin": "Hefei / 合肥",
+      "country": "DE",
+      "destination": "Hamburg / Гамбург",
+      "days": "15–18",
+      "corridor": "Китай → Казахстан → Россия → Беларусь → Польша → Германия",
+      "rates": {
+        "40HQ": 5720
+      },
+      "unit": "container",
+      "cars": 3,
+      "source": "rail_40hq_delivery_rates_china_europe(4).xlsx / ЖД 40HQ / 27",
+      "comment": "Маршрут Hefei → Hamburg указан в CRE.",
+      "chinaChargesIncluded": true
+    },
+    {
+      "id": "rail-24",
+      "mode": "rail",
+      "origin": "Urumqi / 乌鲁木齐",
+      "country": "DE",
+      "destination": "Duisburg / Дуйсбург",
+      "days": "10–15",
+      "corridor": "Китай → Казахстан → Россия → Беларусь → Польша → Германия",
+      "rates": {
+        "40HQ": 4950
+      },
+      "unit": "container",
+      "cars": 3,
+      "source": "rail_40hq_delivery_rates_china_europe(4).xlsx / ЖД 40HQ / 28",
+      "comment": "Короткое плечо от Xinjiang; ставка ниже центрального Китая.",
+      "chinaChargesIncluded": true
+    },
+    {
+      "id": "rail-25",
+      "mode": "rail",
+      "origin": "Lanzhou / 兰州",
+      "country": "DE",
+      "destination": "Hamburg / Гамбург",
+      "days": "15",
+      "corridor": "Китай → Казахстан → Россия → Беларусь → Польша → Германия",
+      "rates": {
+        "40HQ": 5390
+      },
+      "unit": "container",
+      "cars": 3,
+      "source": "rail_40hq_delivery_rates_china_europe(4).xlsx / ЖД 40HQ / 29",
+      "comment": "Маршрут Lanzhou → Hamburg указан в CRE; ставка рассчитана по Germany benchmark.",
+      "chinaChargesIncluded": true
+    },
+    {
+      "id": "rail-26",
+      "mode": "rail",
+      "origin": "Yiwu / 义乌",
+      "country": "CZ",
+      "destination": "Prague / Прага",
+      "days": "18–21",
+      "corridor": "Китай → Казахстан → Россия → Беларусь → Польша → Чехия",
+      "rates": {
+        "40HQ": 6380
+      },
+      "unit": "container",
+      "cars": 3,
+      "source": "rail_40hq_delivery_rates_china_europe(4).xlsx / ЖД 40HQ / 30",
+      "comment": "Yiwu имеет маршруты на Prague; ставка ниже Madrid, выше Germany benchmark.",
+      "chinaChargesIncluded": true
+    },
+    {
+      "id": "rail-27",
+      "mode": "rail",
+      "origin": "Chengdu / 成都",
+      "country": "DE",
+      "destination": "Nuremberg / Нюрнберг",
+      "days": "15–20",
+      "corridor": "Китай → Казахстан → Россия → Беларусь → Польша → Германия",
+      "rates": {
+        "40HQ": 5830
+      },
+      "unit": "container",
+      "cars": 3,
+      "source": "rail_40hq_delivery_rates_china_europe(4).xlsx / ЖД 40HQ / 31",
+      "comment": "Chengdu → Nuremberg указан как маршрут CRE; ставка как Germany inland.",
+      "chinaChargesIncluded": true
+    },
+    {
+      "id": "rail-28",
+      "mode": "rail",
+      "origin": "Wuhan / 武汉",
+      "country": "CZ",
+      "destination": "Prague / Прага",
+      "days": "15–20",
+      "corridor": "Китай → Казахстан → Россия → Беларусь → Польша → Чехия",
+      "rates": {
+        "40HQ": 6050
+      },
+      "unit": "container",
+      "cars": 3,
+      "source": "rail_40hq_delivery_rates_china_europe(4).xlsx / ЖД 40HQ / 32",
+      "comment": "Wuhan → Czech Republic указан в CRE; цена ниже Wuhan → Lyon.",
+      "chinaChargesIncluded": true
+    },
+    {
+      "id": "rail-29",
+      "mode": "rail",
+      "origin": "Xi'an / 西安",
+      "country": "IT",
+      "destination": "Milan / Милан",
+      "days": "18–24",
+      "corridor": "Китай → Казахстан → Россия → Беларусь → Польша → Австрия → Италия",
+      "rates": {
+        "40HQ": 6490
+      },
+      "unit": "container",
+      "cars": 3,
+      "source": "rail_40hq_delivery_rates_china_europe(4).xlsx / ЖД 40HQ / 33",
+      "comment": "Италия доступна через China–Europe rail; ставка ближе к Южной Европе.",
+      "chinaChargesIncluded": true
+    },
+    {
+      "id": "rail-30",
+      "mode": "rail",
+      "origin": "Yiwu / 义乌",
+      "country": "IT",
+      "destination": "Milan / Verona",
+      "days": "18–24",
+      "corridor": "Китай → Казахстан → Россия → Беларусь → Польша → Австрия → Италия",
+      "rates": {
+        "40HQ": 6820
+      },
+      "unit": "container",
+      "cars": 3,
+      "source": "rail_40hq_delivery_rates_china_europe(4).xlsx / ЖД 40HQ / 34",
+      "comment": "Дальнее плечо до Италии; ставка близка к Spain/Italy rail range.",
+      "chinaChargesIncluded": true
+    },
+    {
+      "id": "road-31",
+      "mode": "road",
+      "origin": "Хоргос",
+      "country": "PL",
+      "destination": "Варшава",
+      "days": "20–30",
+      "corridor": "Хоргос → KZ/RU/BY → Польша",
+      "rates": {
+        "vehicle": 3520
+      },
+      "unit": "vehicle",
+      "source": "car_carrier_delivery_rates_china_cis_europe(4).xlsx / Автовоз 40HQ logic / 32",
+      "comment": "Оценка: дальний международный маршрут; Европа лучше по запросу. https://tandemtrack.ru/stoimost-dostavki-avtomobilya-v-evropu/",
+      "truckCapacity": 6,
+      "chinaChargesIncluded": true
+    },
+    {
+      "id": "road-32",
+      "mode": "road",
+      "origin": "Хоргос",
+      "country": "LT",
+      "destination": "Вильнюс",
+      "days": "20–30",
+      "corridor": "Хоргос → KZ/RU/BY → Литва",
+      "rates": {
+        "vehicle": 3465
+      },
+      "unit": "vehicle",
+      "source": "car_carrier_delivery_rates_china_cis_europe(4).xlsx / Автовоз 40HQ logic / 33",
+      "comment": "Оценка: дальний международный маршрут; Европа лучше по запросу. https://tandemtrack.ru/stoimost-dostavki-avtomobilya-v-evropu/",
+      "truckCapacity": 6,
+      "chinaChargesIncluded": true
+    },
+    {
+      "id": "road-33",
+      "mode": "road",
+      "origin": "Хоргос",
+      "country": "DE",
+      "destination": "Берлин",
+      "days": "22–32",
+      "corridor": "Хоргос → KZ/RU/BY/PL → Германия",
+      "rates": {
+        "vehicle": 3850
+      },
+      "unit": "vehicle",
+      "source": "car_carrier_delivery_rates_china_cis_europe(4).xlsx / Автовоз 40HQ logic / 34",
+      "comment": "Оценка: Европа; сверить из-за транзита и санкционных рисков. https://tandemtrack.ru/stoimost-dostavki-avtomobilya-v-evropu/",
+      "truckCapacity": 6,
+      "chinaChargesIncluded": true
+    },
+    {
+      "id": "road-34",
+      "mode": "road",
+      "origin": "Хоргос",
+      "country": "DE",
+      "destination": "Гамбург",
+      "days": "23–34",
+      "corridor": "Хоргос → KZ/RU/BY/PL → Германия",
+      "rates": {
+        "vehicle": 4015
+      },
+      "unit": "vehicle",
+      "source": "car_carrier_delivery_rates_china_cis_europe(4).xlsx / Автовоз 40HQ logic / 35",
+      "comment": "Оценка: дальнее плечо в ЕС; сверить по факту. https://tandemtrack.ru/stoimost-dostavki-avtomobilya-v-evropu/",
+      "truckCapacity": 6,
+      "chinaChargesIncluded": true
+    }
+  ],
+  "validUntil": "2026-10-06",
+  "currency": "USD",
+  "markup": 0.2
+}

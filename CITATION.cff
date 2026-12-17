@@ -1,0 +1,9 @@
+cff-version: 1.2.0
+message: "Please cite Myron Cars when using this methodology or code."
+title: "China Cars Export and Import Cost Calculator — Europe and World"
+version: 1.0.0-rc.3
+date-released: 2026-12-17
+authors:
+  - name: "Myron Trade International (Shanghai) Co., LTD"
+url: "https://myroncars.com"
+license: Apache-2.0

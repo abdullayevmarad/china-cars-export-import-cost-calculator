@@ -1,0 +1,254 @@
+{
+  "AT": {
+    "eu": true,
+    "vat": 0.2,
+    "dutyEstimate": 0.1,
+    "registrationRules": "quote_required"
+  },
+  "BE": {
+    "eu": true,
+    "vat": 0.21,
+    "dutyEstimate": 0.1,
+    "registrationRules": "quote_required"
+  },
+  "BG": {
+    "eu": true,
+    "vat": 0.2,
+    "dutyEstimate": 0.1,
+    "registrationRules": "quote_required"
+  },
+  "HR": {
+    "eu": true,
+    "vat": 0.25,
+    "dutyEstimate": 0.1,
+    "registrationRules": "quote_required"
+  },
+  "CY": {
+    "eu": true,
+    "vat": 0.19,
+    "dutyEstimate": 0.1,
+    "registrationRules": "quote_required"
+  },
+  "CZ": {
+    "eu": true,
+    "vat": 0.21,
+    "dutyEstimate": 0.1,
+    "registrationRules": "quote_required"
+  },
+  "DK": {
+    "eu": true,
+    "vat": 0.25,
+    "dutyEstimate": 0.1,
+    "registrationRules": "quote_required"
+  },
+  "EE": {
+    "eu": true,
+    "vat": 0.24,
+    "dutyEstimate": 0.1,
+    "registrationRules": "quote_required"
+  },
+  "FI": {
+    "eu": true,
+    "vat": 0.255,
+    "dutyEstimate": 0.1,
+    "registrationRules": "quote_required"
+  },
+  "FR": {
+    "eu": true,
+    "vat": 0.2,
+    "dutyEstimate": 0.1,
+    "registrationRules": "quote_required"
+  },
+  "DE": {
+    "eu": true,
+    "vat": 0.19,
+    "dutyEstimate": 0.1,
+    "registrationRules": "quote_required"
+  },
+  "GR": {
+    "eu": true,
+    "vat": 0.24,
+    "dutyEstimate": 0.1,
+    "registrationRules": "quote_required"
+  },
+  "HU": {
+    "eu": true,
+    "vat": 0.27,
+    "dutyEstimate": 0.1,
+    "registrationRules": "quote_required"
+  },
+  "IE": {
+    "eu": true,
+    "vat": 0.23,
+    "dutyEstimate": 0.1,
+    "registrationRules": "quote_required"
+  },
+  "IT": {
+    "eu": true,
+    "vat": 0.22,
+    "dutyEstimate": 0.1,
+    "registrationRules": "quote_required"
+  },
+  "LV": {
+    "eu": true,
+    "vat": 0.21,
+    "dutyEstimate": 0.1,
+    "registrationRules": "quote_required"
+  },
+  "LT": {
+    "eu": true,
+    "vat": 0.21,
+    "dutyEstimate": 0.1,
+    "registrationRules": "quote_required"
+  },
+  "LU": {
+    "eu": true,
+    "vat": 0.17,
+    "dutyEstimate": 0.1,
+    "registrationRules": "quote_required"
+  },
+  "MT": {
+    "eu": true,
+    "vat": 0.18,
+    "dutyEstimate": 0.1,
+    "registrationRules": "quote_required"
+  },
+  "NL": {
+    "eu": true,
+    "vat": 0.21,
+    "dutyEstimate": 0.1,
+    "registrationRules": "quote_required"
+  },
+  "PL": {
+    "eu": true,
+    "vat": 0.23,
+    "dutyEstimate": 0.1,
+    "registrationRules": "quote_required"
+  },
+  "PT": {
+    "eu": true,
+    "vat": 0.23,
+    "dutyEstimate": 0.1,
+    "registrationRules": "quote_required"
+  },
+  "RO": {
+    "eu": true,
+    "vat": 0.21,
+    "dutyEstimate": 0.1,
+    "registrationRules": "quote_required"
+  },
+  "SK": {
+    "eu": true,
+    "vat": 0.23,
+    "dutyEstimate": 0.1,
+    "registrationRules": "quote_required"
+  },
+  "SI": {
+    "eu": true,
+    "vat": 0.22,
+    "dutyEstimate": 0.1,
+    "registrationRules": "quote_required"
+  },
+  "ES": {
+    "eu": true,
+    "vat": 0.21,
+    "dutyEstimate": 0.1,
+    "registrationRules": "quote_required"
+  },
+  "SE": {
+    "eu": true,
+    "vat": 0.25,
+    "dutyEstimate": 0.1,
+    "registrationRules": "quote_required"
+  },
+  "GB": {
+    "eu": false,
+    "vat": null,
+    "dutyEstimate": null,
+    "registrationRules": "quote_required"
+  },
+  "CH": {
+    "eu": false,
+    "vat": null,
+    "dutyEstimate": null,
+    "registrationRules": "quote_required"
+  },
+  "NO": {
+    "eu": false,
+    "vat": null,
+    "dutyEstimate": null,
+    "registrationRules": "quote_required"
+  },
+  "RS": {
+    "eu": false,
+    "vat": null,
+    "dutyEstimate": null,
+    "registrationRules": "quote_required"
+  },
+  "AL": {
+    "eu": false,
+    "vat": null,
+    "dutyEstimate": null,
+    "registrationRules": "quote_required"
+  },
+  "MK": {
+    "eu": false,
+    "vat": null,
+    "dutyEstimate": null,
+    "registrationRules": "quote_required"
+  },
+  "UA": {
+    "eu": false,
+    "vat": null,
+    "dutyEstimate": null,
+    "registrationRules": "quote_required"
+  },
+  "LI": {
+    "eu": false,
+    "vat": null,
+    "dutyEstimate": null,
+    "registrationRules": "quote_required"
+  },
+  "AM": {
+    "eu": false,
+    "vat": null,
+    "dutyEstimate": null,
+    "registrationRules": "quote_required"
+  },
+  "GE": {
+    "eu": false,
+    "vat": null,
+    "dutyEstimate": null,
+    "registrationRules": "quote_required"
+  },
+  "TR": {
+    "eu": false,
+    "vat": null,
+    "dutyEstimate": null,
+    "registrationRules": "quote_required"
+  },
+  "MD": {
+    "eu": false,
+    "vat": null,
+    "dutyEstimate": null,
+    "registrationRules": "quote_required"
+  },
+  "BA": {
+    "eu": false,
+    "vat": null,
+    "dutyEstimate": null,
+    "registrationRules": "quote_required"
+  },
+  "ME": {
+    "eu": false,
+    "vat": null,
+    "dutyEstimate": null,
+    "registrationRules": "quote_required"
+  },
+  "IS": {
+    "eu": false,
+    "vat": null,
+    "dutyEstimate": null,
+    "registrationRules": "quote_required"
+  }
+}

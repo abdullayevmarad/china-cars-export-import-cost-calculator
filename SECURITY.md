@@ -1,0 +1,1 @@
+Report vulnerabilities privately to info@myron-trade.com. No credentials in public code. The API is an unauthenticated, local estimation service; use an HTTPS proxy, rate limits and monitoring in production. Do not include personal data in share URLs or examples. Shared input is stored in the URL fragment; it is visible to anyone receiving the URL.
