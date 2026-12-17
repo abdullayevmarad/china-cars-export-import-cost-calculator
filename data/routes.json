@@ -10,13 +10,13 @@
       "destination": "Hamburg",
       "days": "30–38",
       "rates": {
-        "20GP": 3590,
-        "40GP": 5940,
-        "40HQ": 6200
+        "20GP": 4308,
+        "40GP": 7128,
+        "40HQ": 7440
       },
       "unit": "container",
-      "source": "china_container_shipping_rates_90_routes(6).xlsx / Прайс / 2",
-      "comment": "Северная Европа; базовый порт Hamburg, не включает destination charges.",
+      "source": "Myron Cars commercial reference rates / 2026-12-17",
+      "comment": "Коммерческая референсная ставка Myron Cars. Локальные terminal/destination charges учитываются отдельно по условиям маршрута.",
       "chinaChargesIncluded": true
     },
     {
@@ -27,13 +27,13 @@
       "destination": "Rotterdam",
       "days": "30–36",
       "rates": {
-        "20GP": 3250,
-        "40GP": 5380,
-        "40HQ": 5640
+        "20GP": 3900,
+        "40GP": 6456,
+        "40HQ": 6768
       },
       "unit": "container",
-      "source": "china_container_shipping_rates_90_routes(6).xlsx / Прайс / 3",
-      "comment": "Северная Европа; benchmark Shanghai–Rotterdam.",
+      "source": "Myron Cars commercial reference rates / 2026-12-17",
+      "comment": "Коммерческая референсная ставка Myron Cars. Локальные terminal/destination charges учитываются отдельно по условиям маршрута.",
       "chinaChargesIncluded": true
     },
     {
@@ -44,13 +44,13 @@
       "destination": "Antwerp",
       "days": "31–39",
       "rates": {
-        "20GP": 3460,
-        "40GP": 5720,
-        "40HQ": 5980
+        "20GP": 4152,
+        "40GP": 6864,
+        "40HQ": 7176
       },
       "unit": "container",
-      "source": "china_container_shipping_rates_90_routes(6).xlsx / Прайс / 4",
-      "comment": "Северная Европа; через Antwerp/Zeebrugge по линии.",
+      "source": "Myron Cars commercial reference rates / 2026-12-17",
+      "comment": "Коммерческая референсная ставка Myron Cars. Локальные terminal/destination charges учитываются отдельно по условиям маршрута.",
       "chinaChargesIncluded": true
     },
     {
@@ -61,13 +61,13 @@
       "destination": "Felixstowe",
       "days": "30–40",
       "rates": {
-        "20GP": 3520,
-        "40GP": 5830,
-        "40HQ": 6090
+        "20GP": 4224,
+        "40GP": 6996,
+        "40HQ": 7308
       },
       "unit": "container",
-      "source": "china_container_shipping_rates_90_routes(6).xlsx / Прайс / 5",
-      "comment": "UK; возможны локальные сборы UK port/ISPS отдельно.",
+      "source": "Myron Cars commercial reference rates / 2026-12-17",
+      "comment": "Коммерческая референсная ставка Myron Cars. Локальные terminal/destination charges учитываются отдельно по условиям маршрута.",
       "chinaChargesIncluded": true
     },
     {
@@ -78,13 +78,13 @@
       "destination": "Le Havre",
       "days": "31–40",
       "rates": {
-        "20GP": 3520,
-        "40GP": 5830,
-        "40HQ": 6090
+        "20GP": 4224,
+        "40GP": 6996,
+        "40HQ": 7308
       },
       "unit": "container",
-      "source": "china_container_shipping_rates_90_routes(6).xlsx / Прайс / 6",
-      "comment": "Северная Европа; возможен feeder до inland point.",
+      "source": "Myron Cars commercial reference rates / 2026-12-17",
+      "comment": "Коммерческая референсная ставка Myron Cars. Локальные terminal/destination charges учитываются отдельно по условиям маршрута.",
       "chinaChargesIncluded": true
     },
     {
@@ -95,13 +95,13 @@
       "destination": "Valencia",
       "days": "28–38",
       "rates": {
-        "20GP": 4100,
-        "40GP": 6800,
-        "40HQ": 7060
+        "20GP": 4920,
+        "40GP": 8160,
+        "40HQ": 8472
       },
       "unit": "container",
-      "source": "china_container_shipping_rates_90_routes(6).xlsx / Прайс / 7",
-      "comment": "Средиземноморье; ставка ближе к Med market.",
+      "source": "Myron Cars commercial reference rates / 2026-12-17",
+      "comment": "Коммерческая референсная ставка Myron Cars. Локальные terminal/destination charges учитываются отдельно по условиям маршрута.",
       "chinaChargesIncluded": true
     },
     {
@@ -112,13 +112,13 @@
       "destination": "Genoa",
       "days": "29–39",
       "rates": {
-        "20GP": 4330,
-        "40GP": 7190,
-        "40HQ": 7440
+        "20GP": 5196,
+        "40GP": 8628,
+        "40HQ": 8928
       },
       "unit": "container",
-      "source": "china_container_shipping_rates_90_routes(6).xlsx / Прайс / 8",
-      "comment": "Средиземноморье; benchmark Shanghai–Genoa.",
+      "source": "Myron Cars commercial reference rates / 2026-12-17",
+      "comment": "Коммерческая референсная ставка Myron Cars. Локальные terminal/destination charges учитываются отдельно по условиям маршрута.",
       "chinaChargesIncluded": true
     },
     {
@@ -129,13 +129,13 @@
       "destination": "Gdansk",
       "days": "34–44",
       "rates": {
-        "20GP": 3650,
-        "40GP": 6050,
-        "40HQ": 6300
+        "20GP": 4380,
+        "40GP": 7260,
+        "40HQ": 7560
       },
       "unit": "container",
-      "source": "china_container_shipping_rates_90_routes(6).xlsx / Прайс / 9",
-      "comment": "Baltic feeder/прямой сервис зависит от линии.",
+      "source": "Myron Cars commercial reference rates / 2026-12-17",
+      "comment": "Коммерческая референсная ставка Myron Cars. Локальные terminal/destination charges учитываются отдельно по условиям маршрута.",
       "chinaChargesIncluded": true
     },
     {
@@ -146,13 +146,13 @@
       "destination": "Piraeus",
       "days": "25–35",
       "rates": {
-        "20GP": 4000,
-        "40GP": 6640,
-        "40HQ": 6900
+        "20GP": 4800,
+        "40GP": 7968,
+        "40HQ": 8280
       },
       "unit": "container",
-      "source": "china_container_shipping_rates_90_routes(6).xlsx / Прайс / 10",
-      "comment": "Med hub; возможна перегрузка/feeder.",
+      "source": "Myron Cars commercial reference rates / 2026-12-17",
+      "comment": "Коммерческая референсная ставка Myron Cars. Локальные terminal/destination charges учитываются отдельно по условиям маршрута.",
       "chinaChargesIncluded": true
     },
     {
@@ -163,13 +163,13 @@
       "destination": "Lisbon",
       "days": "34–45",
       "rates": {
-        "20GP": 3840,
-        "40GP": 6370,
-        "40HQ": 6630
+        "20GP": 4608,
+        "40GP": 7644,
+        "40HQ": 7956
       },
       "unit": "container",
-      "source": "china_container_shipping_rates_90_routes(6).xlsx / Прайс / 12",
-      "comment": "Часто через Испанию/Северную Европу + feeder.",
+      "source": "Myron Cars commercial reference rates / 2026-12-17",
+      "comment": "Коммерческая референсная ставка Myron Cars. Локальные terminal/destination charges учитываются отдельно по условиям маршрута.",
       "chinaChargesIncluded": true
     },
     {
@@ -180,13 +180,13 @@
       "destination": "Aarhus",
       "days": "35–45",
       "rates": {
-        "20GP": 3620,
-        "40GP": 5990,
-        "40HQ": 6250
+        "20GP": 4344,
+        "40GP": 7188,
+        "40HQ": 7500
       },
       "unit": "container",
-      "source": "china_container_shipping_rates_90_routes(6).xlsx / Прайс / 13",
-      "comment": "Скандинавия; feeder после главного EU порта.",
+      "source": "Myron Cars commercial reference rates / 2026-12-17",
+      "comment": "Коммерческая референсная ставка Myron Cars. Локальные terminal/destination charges учитываются отдельно по условиям маршрута.",
       "chinaChargesIncluded": true
     },
     {
@@ -197,13 +197,13 @@
       "destination": "Gothenburg",
       "days": "35–45",
       "rates": {
-        "20GP": 3680,
-        "40GP": 6100,
-        "40HQ": 6360
+        "20GP": 4416,
+        "40GP": 7320,
+        "40HQ": 7632
       },
       "unit": "container",
-      "source": "china_container_shipping_rates_90_routes(6).xlsx / Прайс / 14",
-      "comment": "Скандинавия; возможен feeder.",
+      "source": "Myron Cars commercial reference rates / 2026-12-17",
+      "comment": "Коммерческая референсная ставка Myron Cars. Локальные terminal/destination charges учитываются отдельно по условиям маршрута.",
       "chinaChargesIncluded": true
     },
     {
@@ -214,13 +214,13 @@
       "destination": "Oslo",
       "days": "36–48",
       "rates": {
-        "20GP": 3780,
-        "40GP": 6260,
-        "40HQ": 6520
+        "20GP": 4536,
+        "40GP": 7512,
+        "40HQ": 7824
       },
       "unit": "container",
-      "source": "china_container_shipping_rates_90_routes(6).xlsx / Прайс / 15",
-      "comment": "Норвегия; локальные сборы выше среднего.",
+      "source": "Myron Cars commercial reference rates / 2026-12-17",
+      "comment": "Коммерческая референсная ставка Myron Cars. Локальные terminal/destination charges учитываются отдельно по условиям маршрута.",
       "chinaChargesIncluded": true
     },
     {
@@ -231,13 +231,13 @@
       "destination": "Helsinki",
       "days": "36–48",
       "rates": {
-        "20GP": 3710,
-        "40GP": 6150,
-        "40HQ": 6410
+        "20GP": 4452,
+        "40GP": 7380,
+        "40HQ": 7692
       },
       "unit": "container",
-      "source": "china_container_shipping_rates_90_routes(6).xlsx / Прайс / 16",
-      "comment": "Балтика; возможен feeder.",
+      "source": "Myron Cars commercial reference rates / 2026-12-17",
+      "comment": "Коммерческая референсная ставка Myron Cars. Локальные terminal/destination charges учитываются отдельно по условиям маршрута.",
       "chinaChargesIncluded": true
     },
     {
@@ -248,13 +248,13 @@
       "destination": "Klaipeda",
       "days": "36–48",
       "rates": {
-        "20GP": 3780,
-        "40GP": 6260,
-        "40HQ": 6520
+        "20GP": 4536,
+        "40GP": 7512,
+        "40HQ": 7824
       },
       "unit": "container",
-      "source": "china_container_shipping_rates_90_routes(6).xlsx / Прайс / 17",
-      "comment": "Балтика; feeder/транзит через EU hub.",
+      "source": "Myron Cars commercial reference rates / 2026-12-17",
+      "comment": "Коммерческая референсная ставка Myron Cars. Локальные terminal/destination charges учитываются отдельно по условиям маршрута.",
       "chinaChargesIncluded": true
     },
     {
@@ -265,13 +265,13 @@
       "destination": "Riga",
       "days": "37–49",
       "rates": {
-        "20GP": 3810,
-        "40GP": 6320,
-        "40HQ": 6570
+        "20GP": 4572,
+        "40GP": 7584,
+        "40HQ": 7884
       },
       "unit": "container",
-      "source": "china_container_shipping_rates_90_routes(6).xlsx / Прайс / 18",
-      "comment": "Балтика; feeder/транзит через EU hub.",
+      "source": "Myron Cars commercial reference rates / 2026-12-17",
+      "comment": "Коммерческая референсная ставка Myron Cars. Локальные terminal/destination charges учитываются отдельно по условиям маршрута.",
       "chinaChargesIncluded": true
     },
     {
@@ -282,13 +282,13 @@
       "destination": "Tallinn / Muuga",
       "days": "38–50",
       "rates": {
-        "20GP": 3840,
-        "40GP": 6370,
-        "40HQ": 6630
+        "20GP": 4608,
+        "40GP": 7644,
+        "40HQ": 7956
       },
       "unit": "container",
-      "source": "china_container_shipping_rates_90_routes(6).xlsx / Прайс / 19",
-      "comment": "Балтика; feeder/транзит через EU hub.",
+      "source": "Myron Cars commercial reference rates / 2026-12-17",
+      "comment": "Коммерческая референсная ставка Myron Cars. Локальные terminal/destination charges учитываются отдельно по условиям маршрута.",
       "chinaChargesIncluded": true
     },
     {
@@ -299,13 +299,13 @@
       "destination": "Koper",
       "days": "30–42",
       "rates": {
-        "20GP": 4170,
-        "40GP": 6910,
-        "40HQ": 7160
+        "20GP": 5004,
+        "40GP": 8292,
+        "40HQ": 8592
       },
       "unit": "container",
-      "source": "china_container_shipping_rates_90_routes(6).xlsx / Прайс / 20",
-      "comment": "Adriatic/Med; Koper как базовый порт.",
+      "source": "Myron Cars commercial reference rates / 2026-12-17",
+      "comment": "Коммерческая референсная ставка Myron Cars. Локальные terminal/destination charges учитываются отдельно по условиям маршрута.",
       "chinaChargesIncluded": true
     },
     {
@@ -316,13 +316,13 @@
       "destination": "Rijeka",
       "days": "31–43",
       "rates": {
-        "20GP": 4170,
-        "40GP": 6910,
-        "40HQ": 7160
+        "20GP": 5004,
+        "40GP": 8292,
+        "40HQ": 8592
       },
       "unit": "container",
-      "source": "china_container_shipping_rates_90_routes(6).xlsx / Прайс / 21",
-      "comment": "Adriatic/Med; Rijeka как базовый порт.",
+      "source": "Myron Cars commercial reference rates / 2026-12-17",
+      "comment": "Коммерческая референсная ставка Myron Cars. Локальные terminal/destination charges учитываются отдельно по условиям маршрута.",
       "chinaChargesIncluded": true
     },
     {
@@ -333,13 +333,13 @@
       "destination": "Constanta",
       "days": "32–45",
       "rates": {
-        "20GP": 4230,
-        "40GP": 7010,
-        "40HQ": 7270
+        "20GP": 5076,
+        "40GP": 8412,
+        "40HQ": 8724
       },
       "unit": "container",
-      "source": "china_container_shipping_rates_90_routes(6).xlsx / Прайс / 22",
-      "comment": "Черное море; возможна перегрузка.",
+      "source": "Myron Cars commercial reference rates / 2026-12-17",
+      "comment": "Коммерческая референсная ставка Myron Cars. Локальные terminal/destination charges учитываются отдельно по условиям маршрута.",
       "chinaChargesIncluded": true
     },
     {
@@ -350,13 +350,13 @@
       "destination": "Varna",
       "days": "33–46",
       "rates": {
-        "20GP": 4230,
-        "40GP": 7010,
-        "40HQ": 7270
+        "20GP": 5076,
+        "40GP": 8412,
+        "40HQ": 8724
       },
       "unit": "container",
-      "source": "china_container_shipping_rates_90_routes(6).xlsx / Прайс / 23",
-      "comment": "Черное море; возможна перегрузка.",
+      "source": "Myron Cars commercial reference rates / 2026-12-17",
+      "comment": "Коммерческая референсная ставка Myron Cars. Локальные terminal/destination charges учитываются отдельно по условиям маршрута.",
       "chinaChargesIncluded": true
     },
     {
@@ -367,13 +367,13 @@
       "destination": "Limassol",
       "days": "32–44",
       "rates": {
-        "20GP": 4100,
-        "40GP": 6800,
-        "40HQ": 7060
+        "20GP": 4920,
+        "40GP": 8160,
+        "40HQ": 8472
       },
       "unit": "container",
-      "source": "china_container_shipping_rates_90_routes(6).xlsx / Прайс / 25",
-      "comment": "Средиземноморье; островной feeder возможен.",
+      "source": "Myron Cars commercial reference rates / 2026-12-17",
+      "comment": "Коммерческая референсная ставка Myron Cars. Локальные terminal/destination charges учитываются отдельно по условиям маршрута.",
       "chinaChargesIncluded": true
     },
     {
@@ -385,12 +385,12 @@
       "days": "12–14",
       "corridor": "Китай → Казахстан → Россия → Беларусь → Польша",
       "rates": {
-        "40HQ": 4950
+        "40HQ": 5940
       },
       "unit": "container",
       "cars": 3,
-      "source": "rail_40hq_delivery_rates_china_europe(4).xlsx / ЖД 40HQ / 5",
-      "comment": "Средняя ставка из диапазона $4,000–$5,000.",
+      "source": "Myron Cars commercial reference rates / 2026-12-17",
+      "comment": "Коммерческая референсная ставка Myron Cars. Доступность маршрута и места подтверждается перед бронированием.",
       "chinaChargesIncluded": true
     },
     {
@@ -402,12 +402,12 @@
       "days": "18–20",
       "corridor": "Китай → Казахстан → Россия → Беларусь → Польша → Германия → Франция → Испания",
       "rates": {
-        "40HQ": 6600
+        "40HQ": 7920
       },
       "unit": "container",
       "cars": 3,
-      "source": "rail_40hq_delivery_rates_china_europe(4).xlsx / ЖД 40HQ / 6",
-      "comment": "Средняя ставка из диапазона $5,500–$6,500.",
+      "source": "Myron Cars commercial reference rates / 2026-12-17",
+      "comment": "Коммерческая референсная ставка Myron Cars. Доступность маршрута и места подтверждается перед бронированием.",
       "chinaChargesIncluded": true
     },
     {
@@ -419,12 +419,12 @@
       "days": "13–17",
       "corridor": "Китай → Казахстан → Россия → Беларусь → Польша → Германия",
       "rates": {
-        "40HQ": 5500
+        "40HQ": 6600
       },
       "unit": "container",
       "cars": 3,
-      "source": "rail_40hq_delivery_rates_china_europe(4).xlsx / ЖД 40HQ / 7",
-      "comment": "Средняя ставка из диапазона $4,500–$5,500.",
+      "source": "Myron Cars commercial reference rates / 2026-12-17",
+      "comment": "Коммерческая референсная ставка Myron Cars. Доступность маршрута и места подтверждается перед бронированием.",
       "chinaChargesIncluded": true
     },
     {
@@ -436,12 +436,12 @@
       "days": "15–16",
       "corridor": "Китай → Казахстан → Россия → Беларусь → Польша → Германия",
       "rates": {
-        "40HQ": 5500
+        "40HQ": 6600
       },
       "unit": "container",
       "cars": 3,
-      "source": "rail_40hq_delivery_rates_china_europe(4).xlsx / ЖД 40HQ / 8",
-      "comment": "Средняя ставка из диапазона $4,500–$5,500.",
+      "source": "Myron Cars commercial reference rates / 2026-12-17",
+      "comment": "Коммерческая референсная ставка Myron Cars. Доступность маршрута и места подтверждается перед бронированием.",
       "chinaChargesIncluded": true
     },
     {
@@ -453,12 +453,12 @@
       "days": "18–20",
       "corridor": "Китай → Казахстан → Россия → Беларусь → Польша → Германия → Франция",
       "rates": {
-        "40HQ": 6325
+        "40HQ": 7590
       },
       "unit": "container",
       "cars": 3,
-      "source": "rail_40hq_delivery_rates_china_europe(4).xlsx / ЖД 40HQ / 9",
-      "comment": "Средняя ставка из диапазона $5,000–$6,500.",
+      "source": "Myron Cars commercial reference rates / 2026-12-17",
+      "comment": "Коммерческая референсная ставка Myron Cars. Доступность маршрута и места подтверждается перед бронированием.",
       "chinaChargesIncluded": true
     },
     {
@@ -470,12 +470,12 @@
       "days": "12–16",
       "corridor": "Китай → Казахстан → Россия → Беларусь → Польша",
       "rates": {
-        "40HQ": 5280
+        "40HQ": 6336
       },
       "unit": "container",
       "cars": 3,
-      "source": "rail_40hq_delivery_rates_china_europe(4).xlsx / ЖД 40HQ / 14",
-      "comment": "Ключевой входной терминал ЕС; ставка рассчитана по рынку China–Europe 40HQ.",
+      "source": "Myron Cars commercial reference rates / 2026-12-17",
+      "comment": "Коммерческая референсная ставка Myron Cars. Доступность маршрута и места подтверждается перед бронированием.",
       "chinaChargesIncluded": true
     },
     {
@@ -487,12 +487,12 @@
       "days": "16–20",
       "corridor": "Китай → Казахстан → Россия → Беларусь → Польша",
       "rates": {
-        "40HQ": 5500
+        "40HQ": 6600
       },
       "unit": "container",
       "cars": 3,
-      "source": "rail_40hq_delivery_rates_china_europe(4).xlsx / ЖД 40HQ / 15",
-      "comment": "Основной европейский хаб; ставка рассчитана по рынку China–Europe 40HQ.",
+      "source": "Myron Cars commercial reference rates / 2026-12-17",
+      "comment": "Коммерческая референсная ставка Myron Cars. Доступность маршрута и места подтверждается перед бронированием.",
       "chinaChargesIncluded": true
     },
     {
@@ -504,12 +504,12 @@
       "days": "15–18",
       "corridor": "Китай → Казахстан → Россия → Беларусь → Польша → Германия",
       "rates": {
-        "40HQ": 5720
+        "40HQ": 6864
       },
       "unit": "container",
       "cars": 3,
-      "source": "rail_40hq_delivery_rates_china_europe(4).xlsx / ЖД 40HQ / 16",
-      "comment": "Оценка рядом с маршрутом Chongqing → Duisburg, с поправкой на терминал.",
+      "source": "Myron Cars commercial reference rates / 2026-12-17",
+      "comment": "Коммерческая референсная ставка Myron Cars. Доступность маршрута и места подтверждается перед бронированием.",
       "chinaChargesIncluded": true
     },
     {
@@ -521,12 +521,12 @@
       "days": "11–18",
       "corridor": "Китай → Казахстан → Россия → Беларусь → Польша → Чехия",
       "rates": {
-        "40HQ": 5830
+        "40HQ": 6996
       },
       "unit": "container",
       "cars": 3,
-      "source": "rail_40hq_delivery_rates_china_europe(4).xlsx / ЖД 40HQ / 17",
-      "comment": "Есть фиксированный сервис Xi'an → Prague; ставка дана как ориентир 40HQ.",
+      "source": "Myron Cars commercial reference rates / 2026-12-17",
+      "comment": "Коммерческая референсная ставка Myron Cars. Доступность маршрута и места подтверждается перед бронированием.",
       "chinaChargesIncluded": true
     },
     {
@@ -538,12 +538,12 @@
       "days": "12–16",
       "corridor": "Китай → Казахстан → Россия → Беларусь → Польша",
       "rates": {
-        "40HQ": 5170
+        "40HQ": 6204
       },
       "unit": "container",
       "cars": 3,
-      "source": "rail_40hq_delivery_rates_china_europe(4).xlsx / ЖД 40HQ / 18",
-      "comment": "Маршрут Zhengzhou → Warsaw указан в CRE; ставка ниже Hamburg за счёт более короткого плеча.",
+      "source": "Myron Cars commercial reference rates / 2026-12-17",
+      "comment": "Коммерческая референсная ставка Myron Cars. Доступность маршрута и места подтверждается перед бронированием.",
       "chinaChargesIncluded": true
     },
     {
@@ -555,12 +555,12 @@
       "days": "15–20",
       "corridor": "Китай → Казахстан → Россия → Беларусь → Польша → Германия → Нидерланды",
       "rates": {
-        "40HQ": 5940
+        "40HQ": 7128
       },
       "unit": "container",
       "cars": 3,
-      "source": "rail_40hq_delivery_rates_china_europe(4).xlsx / ЖД 40HQ / 19",
-      "comment": "Tilburg — один из ключевых европейских пунктов; ставка на базе Europe 40HQ.",
+      "source": "Myron Cars commercial reference rates / 2026-12-17",
+      "comment": "Коммерческая референсная ставка Myron Cars. Доступность маршрута и места подтверждается перед бронированием.",
       "chinaChargesIncluded": true
     },
     {
@@ -572,12 +572,12 @@
       "days": "18",
       "corridor": "Китай → Казахстан → Россия → Беларусь → Польша → Германия",
       "rates": {
-        "40HQ": 6050
+        "40HQ": 7260
       },
       "unit": "container",
       "cars": 3,
-      "source": "rail_40hq_delivery_rates_china_europe(4).xlsx / ЖД 40HQ / 20",
-      "comment": "Маршрут есть в CRE; ставка близка к верхней части China–Germany rail.",
+      "source": "Myron Cars commercial reference rates / 2026-12-17",
+      "comment": "Коммерческая референсная ставка Myron Cars. Доступность маршрута и места подтверждается перед бронированием.",
       "chinaChargesIncluded": true
     },
     {
@@ -589,12 +589,12 @@
       "days": "15–19",
       "corridor": "Китай → Казахстан → Россия → Беларусь → Польша",
       "rates": {
-        "40HQ": 5720
+        "40HQ": 6864
       },
       "unit": "container",
       "cars": 3,
-      "source": "rail_40hq_delivery_rates_china_europe(4).xlsx / ЖД 40HQ / 21",
-      "comment": "Новый маршрут через Khorgos; ставка как Польша/Центральная Европа.",
+      "source": "Myron Cars commercial reference rates / 2026-12-17",
+      "comment": "Коммерческая референсная ставка Myron Cars. Доступность маршрута и места подтверждается перед бронированием.",
       "chinaChargesIncluded": true
     },
     {
@@ -606,12 +606,12 @@
       "days": "16–21",
       "corridor": "Китай → Казахстан → Россия → Беларусь → Польша → Венгрия",
       "rates": {
-        "40HQ": 5940
+        "40HQ": 7128
       },
       "unit": "container",
       "cars": 3,
-      "source": "rail_40hq_delivery_rates_china_europe(4).xlsx / ЖД 40HQ / 22",
-      "comment": "Маршрут Jinan → Budapest указан в расписаниях CRE; ставка как Central Europe.",
+      "source": "Myron Cars commercial reference rates / 2026-12-17",
+      "comment": "Коммерческая референсная ставка Myron Cars. Доступность маршрута и места подтверждается перед бронированием.",
       "chinaChargesIncluded": true
     },
     {
@@ -623,12 +623,12 @@
       "days": "16–21",
       "corridor": "Китай → Казахстан → Россия → Беларусь → Польша → Венгрия",
       "rates": {
-        "40HQ": 5830
+        "40HQ": 6996
       },
       "unit": "container",
       "cars": 3,
-      "source": "rail_40hq_delivery_rates_china_europe(4).xlsx / ЖД 40HQ / 23",
-      "comment": "Маршрут указан в CRE; ставка чуть выше Germany benchmark.",
+      "source": "Myron Cars commercial reference rates / 2026-12-17",
+      "comment": "Коммерческая референсная ставка Myron Cars. Доступность маршрута и места подтверждается перед бронированием.",
       "chinaChargesIncluded": true
     },
     {
@@ -640,12 +640,12 @@
       "days": "16–21",
       "corridor": "Китай → Казахстан → Россия → Беларусь → Польша → Венгрия",
       "rates": {
-        "40HQ": 5830
+        "40HQ": 6996
       },
       "unit": "container",
       "cars": 3,
-      "source": "rail_40hq_delivery_rates_china_europe(4).xlsx / ЖД 40HQ / 24",
-      "comment": "Маршрут Xi'an → Budapest указан в CRE; ставка как Central Europe.",
+      "source": "Myron Cars commercial reference rates / 2026-12-17",
+      "comment": "Коммерческая референсная ставка Myron Cars. Доступность маршрута и места подтверждается перед бронированием.",
       "chinaChargesIncluded": true
     },
     {
@@ -657,12 +657,12 @@
       "days": "15",
       "corridor": "Китай → Россия/Беларусь → Польша",
       "rates": {
-        "40HQ": 5500
+        "40HQ": 6600
       },
       "unit": "container",
       "cars": 3,
-      "source": "rail_40hq_delivery_rates_china_europe(4).xlsx / ЖД 40HQ / 25",
-      "comment": "Маршрут Suzhou → Warsaw указан в CRE; ставка как Польша/ЕС.",
+      "source": "Myron Cars commercial reference rates / 2026-12-17",
+      "comment": "Коммерческая референсная ставка Myron Cars. Доступность маршрута и места подтверждается перед бронированием.",
       "chinaChargesIncluded": true
     },
     {
@@ -674,12 +674,12 @@
       "days": "15–18",
       "corridor": "Китай → Россия/Беларусь → Польша → Германия",
       "rates": {
-        "40HQ": 5720
+        "40HQ": 6864
       },
       "unit": "container",
       "cars": 3,
-      "source": "rail_40hq_delivery_rates_china_europe(4).xlsx / ЖД 40HQ / 26",
-      "comment": "Маршрут Suzhou → Hamburg/Duisburg указан в CRE.",
+      "source": "Myron Cars commercial reference rates / 2026-12-17",
+      "comment": "Коммерческая референсная ставка Myron Cars. Доступность маршрута и места подтверждается перед бронированием.",
       "chinaChargesIncluded": true
     },
     {
@@ -691,12 +691,12 @@
       "days": "15–18",
       "corridor": "Китай → Казахстан → Россия → Беларусь → Польша → Германия",
       "rates": {
-        "40HQ": 5720
+        "40HQ": 6864
       },
       "unit": "container",
       "cars": 3,
-      "source": "rail_40hq_delivery_rates_china_europe(4).xlsx / ЖД 40HQ / 27",
-      "comment": "Маршрут Hefei → Hamburg указан в CRE.",
+      "source": "Myron Cars commercial reference rates / 2026-12-17",
+      "comment": "Коммерческая референсная ставка Myron Cars. Доступность маршрута и места подтверждается перед бронированием.",
       "chinaChargesIncluded": true
     },
     {
@@ -708,12 +708,12 @@
       "days": "10–15",
       "corridor": "Китай → Казахстан → Россия → Беларусь → Польша → Германия",
       "rates": {
-        "40HQ": 4950
+        "40HQ": 5940
       },
       "unit": "container",
       "cars": 3,
-      "source": "rail_40hq_delivery_rates_china_europe(4).xlsx / ЖД 40HQ / 28",
-      "comment": "Короткое плечо от Xinjiang; ставка ниже центрального Китая.",
+      "source": "Myron Cars commercial reference rates / 2026-12-17",
+      "comment": "Коммерческая референсная ставка Myron Cars. Доступность маршрута и места подтверждается перед бронированием.",
       "chinaChargesIncluded": true
     },
     {
@@ -725,12 +725,12 @@
       "days": "15",
       "corridor": "Китай → Казахстан → Россия → Беларусь → Польша → Германия",
       "rates": {
-        "40HQ": 5390
+        "40HQ": 6468
       },
       "unit": "container",
       "cars": 3,
-      "source": "rail_40hq_delivery_rates_china_europe(4).xlsx / ЖД 40HQ / 29",
-      "comment": "Маршрут Lanzhou → Hamburg указан в CRE; ставка рассчитана по Germany benchmark.",
+      "source": "Myron Cars commercial reference rates / 2026-12-17",
+      "comment": "Коммерческая референсная ставка Myron Cars. Доступность маршрута и места подтверждается перед бронированием.",
       "chinaChargesIncluded": true
     },
     {
@@ -742,12 +742,12 @@
       "days": "18–21",
       "corridor": "Китай → Казахстан → Россия → Беларусь → Польша → Чехия",
       "rates": {
-        "40HQ": 6380
+        "40HQ": 7656
       },
       "unit": "container",
       "cars": 3,
-      "source": "rail_40hq_delivery_rates_china_europe(4).xlsx / ЖД 40HQ / 30",
-      "comment": "Yiwu имеет маршруты на Prague; ставка ниже Madrid, выше Germany benchmark.",
+      "source": "Myron Cars commercial reference rates / 2026-12-17",
+      "comment": "Коммерческая референсная ставка Myron Cars. Доступность маршрута и места подтверждается перед бронированием.",
       "chinaChargesIncluded": true
     },
     {
@@ -759,12 +759,12 @@
       "days": "15–20",
       "corridor": "Китай → Казахстан → Россия → Беларусь → Польша → Германия",
       "rates": {
-        "40HQ": 5830
+        "40HQ": 6996
       },
       "unit": "container",
       "cars": 3,
-      "source": "rail_40hq_delivery_rates_china_europe(4).xlsx / ЖД 40HQ / 31",
-      "comment": "Chengdu → Nuremberg указан как маршрут CRE; ставка как Germany inland.",
+      "source": "Myron Cars commercial reference rates / 2026-12-17",
+      "comment": "Коммерческая референсная ставка Myron Cars. Доступность маршрута и места подтверждается перед бронированием.",
       "chinaChargesIncluded": true
     },
     {
@@ -776,12 +776,12 @@
       "days": "15–20",
       "corridor": "Китай → Казахстан → Россия → Беларусь → Польша → Чехия",
       "rates": {
-        "40HQ": 6050
+        "40HQ": 7260
       },
       "unit": "container",
       "cars": 3,
-      "source": "rail_40hq_delivery_rates_china_europe(4).xlsx / ЖД 40HQ / 32",
-      "comment": "Wuhan → Czech Republic указан в CRE; цена ниже Wuhan → Lyon.",
+      "source": "Myron Cars commercial reference rates / 2026-12-17",
+      "comment": "Коммерческая референсная ставка Myron Cars. Доступность маршрута и места подтверждается перед бронированием.",
       "chinaChargesIncluded": true
     },
     {
@@ -793,12 +793,12 @@
       "days": "18–24",
       "corridor": "Китай → Казахстан → Россия → Беларусь → Польша → Австрия → Италия",
       "rates": {
-        "40HQ": 6490
+        "40HQ": 7788
       },
       "unit": "container",
       "cars": 3,
-      "source": "rail_40hq_delivery_rates_china_europe(4).xlsx / ЖД 40HQ / 33",
-      "comment": "Италия доступна через China–Europe rail; ставка ближе к Южной Европе.",
+      "source": "Myron Cars commercial reference rates / 2026-12-17",
+      "comment": "Коммерческая референсная ставка Myron Cars. Доступность маршрута и места подтверждается перед бронированием.",
       "chinaChargesIncluded": true
     },
     {
@@ -810,12 +810,12 @@
       "days": "18–24",
       "corridor": "Китай → Казахстан → Россия → Беларусь → Польша → Австрия → Италия",
       "rates": {
-        "40HQ": 6820
+        "40HQ": 8184
       },
       "unit": "container",
       "cars": 3,
-      "source": "rail_40hq_delivery_rates_china_europe(4).xlsx / ЖД 40HQ / 34",
-      "comment": "Дальнее плечо до Италии; ставка близка к Spain/Italy rail range.",
+      "source": "Myron Cars commercial reference rates / 2026-12-17",
+      "comment": "Коммерческая референсная ставка Myron Cars. Доступность маршрута и места подтверждается перед бронированием.",
       "chinaChargesIncluded": true
     },
     {
@@ -827,11 +827,11 @@
       "days": "20–30",
       "corridor": "Хоргос → KZ/RU/BY → Польша",
       "rates": {
-        "vehicle": 3520
+        "vehicle": 4224
       },
       "unit": "vehicle",
-      "source": "car_carrier_delivery_rates_china_cis_europe(4).xlsx / Автовоз 40HQ logic / 32",
-      "comment": "Оценка: дальний международный маршрут; Европа лучше по запросу. https://tandemtrack.ru/stoimost-dostavki-avtomobilya-v-evropu/",
+      "source": "Myron Cars commercial reference rates / 2026-12-17",
+      "comment": "Коммерческая референсная ставка Myron Cars. Доступность перевозчика и транзитный маршрут подтверждаются перед бронированием.",
       "truckCapacity": 6,
       "chinaChargesIncluded": true
     },
@@ -844,11 +844,11 @@
       "days": "20–30",
       "corridor": "Хоргос → KZ/RU/BY → Литва",
       "rates": {
-        "vehicle": 3465
+        "vehicle": 4158
       },
       "unit": "vehicle",
-      "source": "car_carrier_delivery_rates_china_cis_europe(4).xlsx / Автовоз 40HQ logic / 33",
-      "comment": "Оценка: дальний международный маршрут; Европа лучше по запросу. https://tandemtrack.ru/stoimost-dostavki-avtomobilya-v-evropu/",
+      "source": "Myron Cars commercial reference rates / 2026-12-17",
+      "comment": "Коммерческая референсная ставка Myron Cars. Доступность перевозчика и транзитный маршрут подтверждаются перед бронированием.",
       "truckCapacity": 6,
       "chinaChargesIncluded": true
     },
@@ -861,11 +861,11 @@
       "days": "22–32",
       "corridor": "Хоргос → KZ/RU/BY/PL → Германия",
       "rates": {
-        "vehicle": 3850
+        "vehicle": 4620
       },
       "unit": "vehicle",
-      "source": "car_carrier_delivery_rates_china_cis_europe(4).xlsx / Автовоз 40HQ logic / 34",
-      "comment": "Оценка: Европа; сверить из-за транзита и санкционных рисков. https://tandemtrack.ru/stoimost-dostavki-avtomobilya-v-evropu/",
+      "source": "Myron Cars commercial reference rates / 2026-12-17",
+      "comment": "Коммерческая референсная ставка Myron Cars. Доступность перевозчика и транзитный маршрут подтверждаются перед бронированием.",
       "truckCapacity": 6,
       "chinaChargesIncluded": true
     },
@@ -878,16 +878,15 @@
       "days": "23–34",
       "corridor": "Хоргос → KZ/RU/BY/PL → Германия",
       "rates": {
-        "vehicle": 4015
+        "vehicle": 4818
       },
       "unit": "vehicle",
-      "source": "car_carrier_delivery_rates_china_cis_europe(4).xlsx / Автовоз 40HQ logic / 35",
-      "comment": "Оценка: дальнее плечо в ЕС; сверить по факту. https://tandemtrack.ru/stoimost-dostavki-avtomobilya-v-evropu/",
+      "source": "Myron Cars commercial reference rates / 2026-12-17",
+      "comment": "Коммерческая референсная ставка Myron Cars. Доступность перевозчика и транзитный маршрут подтверждаются перед бронированием.",
       "truckCapacity": 6,
       "chinaChargesIncluded": true
     }
   ],
   "validUntil": "2027-06-17",
-  "currency": "USD",
-  "markup": 0.2
+  "currency": "USD"
 }
